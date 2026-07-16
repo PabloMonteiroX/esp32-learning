@@ -10,6 +10,10 @@
 #include "esp_mac.h"
 #include "esp_system.h"
 
+/*----------------------------------------------------------
+ * Constants
+ *---------------------------------------------------------*/
+
 #define BYTES_PER_KB      1024UL
 #define HZ_PER_MHZ        1000000UL
 #define MAC_ADDRESS_SIZE  6
@@ -32,6 +36,7 @@ static void printFooter(void)
     printf("============================================================\n");
     printf("              SYSTEM LAB COMPLETED SUCCESSFULLY\n");
     printf("============================================================\n");
+    printf("\n");
 }
 
 /*----------------------------------------------------------
