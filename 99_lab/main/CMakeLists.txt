@@ -6,6 +6,7 @@ idf_component_register(
 
         "labs/system/system.c"
         "labs/gpio/gpio_lab.c"
+        "labs/timing/timing_lab.c"
     INCLUDE_DIRS
         "."
 )
